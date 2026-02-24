@@ -1,0 +1,53 @@
+body {
+        background-color: cornflowerblue;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: aliceblue;
+        padding: 60px;
+        font-size: 25pt;
+    }
+
+h1 {
+    font-size: 40pt;
+    justify-self: center;
+    }
+
+#dogImgs {
+    height: 400px;
+    width: 500px;
+    border: 2px solid cornflowerblue;
+ 
+}
+
+#message {
+    color: crimson;
+    font-weight: 400;
+    margin-top: 20px;
+    font-size: 30pt;
+    padding: 20px;
+}
+    
+#ImgBtn {
+    background-color: black;
+    color: aqua;
+    border: black;
+    font-size: 12pt;
+    padding: 20px;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+#ImgBtn:active {
+    background-color: darkgrey;
+}
+
+#breedInput {
+    padding: 12px;
+    width: 300px;
+    background-color: rgb(223, 212, 212);
+}
+
+::placeholder {
+    font-size: 15pt;
+    color:rgb(127, 129, 129);
+}
+
